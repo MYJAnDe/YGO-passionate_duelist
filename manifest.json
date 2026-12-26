@@ -1,0 +1,29 @@
+{
+  "version": "2026-12-26",
+  "packs": [
+    {
+      "id": "core",
+      "name": "决斗核心运行库",
+      "kind": "core",
+      "version": "2026-12-26",
+      "file": "ygo-core-20261226.zip",
+      "dest": "",
+      "size": 87461181,
+      "sha256": "0ea96d291a3753c15c4e580ed13303fe77929b6446528d26a6c1754b49ab0bef",
+      "required": true,
+      "url": "https://github.com/MYJAnDe/YGO-passionate_duelist/releases/download/assets-20261226/ygo-core-20261226.zip"
+    },
+    {
+      "id": "ygo-super-pre-26.12.25",
+      "name": "ygo超先行拓展包26.12.25",
+      "kind": "expansion",
+      "version": "26.12.25",
+      "file": "ygo-super-pre-26.12.25.ypk",
+      "dest": "ygo超先行拓展包26.12.25.ypk",
+      "size": 26299627,
+      "sha256": "62965c2423ecb2852a9cce0692bd6524e5b1fc0887a9c7a88b1b4ead0cc0cf8e",
+      "required": true,
+      "url": "https://github.com/MYJAnDe/YGO-passionate_duelist/releases/download/assets-20261226/ygo-super-pre-26.12.25.ypk"
+    }
+  ]
+}
