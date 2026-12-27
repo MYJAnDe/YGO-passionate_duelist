@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-26",
+  "version": "2026-12-27",
   "packs": [
     {
       "id": "core",
@@ -24,6 +24,18 @@
       "sha256": "62965c2423ecb2852a9cce0692bd6524e5b1fc0887a9c7a88b1b4ead0cc0cf8e",
       "required": true,
       "url": "https://github.com/MYJAnDe/YGO-passionate_duelist/releases/download/assets-20261226/ygo-super-pre-26.12.25.ypk"
+    },
+    {
+      "id": "ygo-old-versions-20261227",
+      "name": "YGO历史旧版卡补充包20261227",
+      "kind": "expansion",
+      "version": "2026-12-27",
+      "file": "ygo-old-versions-20261227.ypk",
+      "dest": "YGO历史旧版卡补充包_20261227.ypk",
+      "size": 139230,
+      "sha256": "67796110cd7e0e534c44a380297b7cd8db65d2e09ff10a29f53f23d45701de1f",
+      "required": false,
+      "url": "https://github.com/MYJAnDe/YGO-passionate_duelist/releases/download/assets-20261226/ygo-old-versions-20261227.ypk"
     }
   ]
 }
